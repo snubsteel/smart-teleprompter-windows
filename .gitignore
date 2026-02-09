@@ -1,0 +1,11 @@
+# dotnet
+bin/
+obj/
+.vs/
+
+# rust
+target/
+
+# misc
+.DS_Store
+Thumbs.db
