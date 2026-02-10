@@ -1,10 +1,19 @@
-# dotnet
+# dotnet / visual studio
 bin/
 obj/
 .vs/
+*.user
+*.suo
 
-# rust
+# rust / cargo
 target/
+**/target/
+**/*.rs.bk
+.cargo/
+
+# build outputs
+dist/
+out/
 
 # misc
 .DS_Store
